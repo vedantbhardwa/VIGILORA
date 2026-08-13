@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>VIGILORA | Crime Intelligence Dashboard</title>
+
+    <link
+        rel="stylesheet"
+        href="/style.css"
+    >
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="topbar">
+
+        <div>
+            <h1>VIGILORA</h1>
+
+            <p>
+                AI-Driven Crime Analytics & Visualization
+            </p>
+        </div>
+
+        <div class="connection">
+
+            <span id="connectionDot"></span>
+
+            <span id="connectionText">
+                Connecting...
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav class="navigation">
+
+        <button
+            onclick="showSection('dashboardSection')"
+        >
+            Dashboard
+        </button>
+
+        <button
+            onclick="showSection('crimesSection')"
+        >
+            Crimes
+        </button>
+
+        <button
+            onclick="showSection('hotspotsSection')"
+        >
+            Hotspots
+        </button>
+
+        <button
+            onclick="showSection('insightsSection')"
+        >
+            AI Insights
+        </button>
+
+        <button
+            onclick="showSection('predictionSection')"
+        >
+            Prediction
+        </button>
+
+    </nav>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section
+            id="dashboardSection"
+            class="section active"
+        >
+
+            <div class="section-title">
+
+                <div>
+
+                    <h2>
+                        Crime Intelligence Dashboard
+                    </h2>
+
+                    <p>
+                        Real-time overview of available crime data.
+                    </p>
+
+                </div>
+
+                <button
+                    class="refresh-btn"
+                    onclick="startVigilora()"
+                >
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <!-- STAT CARDS -->
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <span>
+                        Total Crimes
+                    </span>
+
+                    <strong id="totalCrimes">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>
+                        Crime Types
+                    </span>
+
+                    <strong id="crimeTypes">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>
+                        Areas
+                    </span>
+
+                    <strong id="crimeAreas">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <div class="card">
+
+                    <span>
+                        ML Status
+                    </span>
+
+                    <strong id="mlStatus">
+                        —
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- DASHBOARD STATUS -->
+
+            <div
+                id="dashboardStatus"
+                class="status"
+            >
+                Connecting to VIGILORA backend...
+            </div>
+
+
+            <!-- CHARTS -->
+
+            <div class="grid">
+
+                <div class="panel">
+
+                    <h3>
+                        Crime Distribution
+                    </h3>
+
+                    <div id="crimeChart">
+                        Loading crime distribution...
+                    </div>
+
+                </div>
+
+
+                <div class="panel">
+
+                    <h3>
+                        Area Distribution
+                    </h3>
+
+                    <div id="areaChart">
+                        Loading area distribution...
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CRIMES ================= -->
+
+        <section
+            id="crimesSection"
+            class="section"
+        >
+
+            <div class="section-title">
+
+                <h2>
+                    Crime Records
+                </h2>
+
+            </div>
+
+
+            <div class="filters">
+
+                <input
+                    id="crimeFilter"
+                    placeholder="Crime type"
+                >
+
+                <input
+                    id="areaFilter"
+                    placeholder="Area"
+                >
+
+                <button
+                    onclick="filterCrimes()"
+                >
+                    Filter
+                </button>
+
+                <button
+                    onclick="resetFilters()"
+                >
+                    Reset
+                </button>
+
+            </div>
+
+
+            <div class="panel table-panel">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>ID</th>
+
+                            <th>Crime Type</th>
+
+                            <th>Area</th>
+
+                            <th>Date</th>
+
+                            <th>Time</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="crimeTable">
+
+                        <tr>
+
+                            <td colspan="5">
+                                Loading...
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOTSPOTS ================= -->
+
+        <section
+            id="hotspotsSection"
+            class="section"
+        >
+
+            <h2>
+                Crime Hotspots
+            </h2>
+
+            <div
+                id="hotspotContainer"
+                class="grid"
+            >
+
+                <div class="panel">
+                    Loading hotspots...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INSIGHTS ================= -->
+
+        <section
+            id="insightsSection"
+            class="section"
+        >
+
+            <h2>
+                AI Crime Insights
+            </h2>
+
+            <div
+                id="insightContainer"
+                class="grid"
+            >
+
+                <div class="panel">
+                    Loading insights...
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PREDICTION ================= -->
+
+        <section
+            id="predictionSection"
+            class="section"
+        >
+
+            <h2>
+                Crime Prediction
+            </h2>
+
+            <div
+                id="predictionStatus"
+                class="panel"
+            >
+
+                Checking prediction model...
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        VIGILORA © 2026 —
+        AI-Driven Crime Analytics & Visualization
+
+    </footer>
+
+
+    <script src="/dashboard.js"></script>
+
+</body>
+
+</html>

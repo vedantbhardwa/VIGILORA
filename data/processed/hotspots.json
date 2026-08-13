@@ -1,0 +1,17 @@
+{
+    "total_hotspots": 1,
+    "hotspots": [
+        {
+            "hotspot_id": 0,
+            "latitude": 28.6139,
+            "longitude": 77.209,
+            "crime_count": 2,
+            "crime_types": {
+                "Theft": 2
+            },
+            "areas": {
+                "Central": 2
+            }
+        }
+    ]
+}

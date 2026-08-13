@@ -1,0 +1,7 @@
+crime_type,date,time,latitude,longitude,area
+Theft,2026-01-05,10:30,28.6139,77.2090,Central
+Burglary,2026-01-08,22:15,28.6304,77.2177,North
+Robbery,2026-01-12,20:10,28.5355,77.3910,East
+Theft,2026-02-02,14:20,28.4595,77.0266,South
+Fraud,2026-02-15,11:00,28.4089,77.3178,West
+Theft,2026-03-04,19:45,28.6139,77.2090,Central

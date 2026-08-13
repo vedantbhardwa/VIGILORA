@@ -1,0 +1,7 @@
+crime_type,date,time,latitude,longitude,area,year,month,day,day_of_week,month_name,crime_count
+Theft,2026-01-05,10:30:00,28.6139,77.209,Central,2026,1,5,Monday,January,1
+Burglary,2026-01-08,22:15:00,28.6304,77.2177,North,2026,1,8,Thursday,January,1
+Robbery,2026-01-12,20:10:00,28.5355,77.391,East,2026,1,12,Monday,January,1
+Theft,2026-02-02,14:20:00,28.4595,77.0266,South,2026,2,2,Monday,February,1
+Fraud,2026-02-15,11:00:00,28.4089,77.3178,West,2026,2,15,Sunday,February,1
+Theft,2026-03-04,19:45:00,28.6139,77.209,Central,2026,3,4,Wednesday,March,1

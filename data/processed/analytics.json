@@ -1,0 +1,81 @@
+{
+    "summary": {
+        "total_crimes": 6,
+        "total_crime_types": 4,
+        "total_areas": 5
+    },
+    "crime_types": {
+        "Theft": 3,
+        "Burglary": 1,
+        "Robbery": 1,
+        "Fraud": 1
+    },
+    "areas": {
+        "Central": 2,
+        "North": 1,
+        "East": 1,
+        "South": 1,
+        "West": 1
+    },
+    "monthly_trend": [
+        {
+            "year": 2026,
+            "month": 1,
+            "crime_count": 3
+        },
+        {
+            "year": 2026,
+            "month": 2,
+            "crime_count": 2
+        },
+        {
+            "year": 2026,
+            "month": 3,
+            "crime_count": 1
+        }
+    ],
+    "weekday_analysis": {
+        "Monday": 3,
+        "Thursday": 1,
+        "Sunday": 1,
+        "Wednesday": 1
+    },
+    "peak_time": {
+        "peak_hour": 10,
+        "peak_hour_label": "10:00"
+    },
+    "locations": [
+        {
+            "area": "Central",
+            "latitude": 28.6139,
+            "longitude": 77.209,
+            "crime_count": 2
+        },
+        {
+            "area": "East",
+            "latitude": 28.5355,
+            "longitude": 77.391,
+            "crime_count": 1
+        },
+        {
+            "area": "North",
+            "latitude": 28.6304,
+            "longitude": 77.2177,
+            "crime_count": 1
+        },
+        {
+            "area": "South",
+            "latitude": 28.4595,
+            "longitude": 77.0266,
+            "crime_count": 1
+        },
+        {
+            "area": "West",
+            "latitude": 28.4089,
+            "longitude": 77.3178,
+            "crime_count": 1
+        }
+    ],
+    "top_crime": "Theft",
+    "top_area": "Central"
+}
